@@ -1,0 +1,31 @@
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  
+  &__skill {
+    padding: 1rem 2rem;
+    margin-bottom: 1.5rem;
+    margin-right: 1.5rem;
+    font-size: 1.6rem;
+    background: rgba(#999, 0.2);
+    border-radius: $commonBorderRadius;
+    font-weight: 600;
+    color: #777;
+  }
+}
+.skills-list{
+  &__skill {
+    display: inline-block;
+    padding: .8rem 1rem;
+    margin-bottom: 1rem;
+    margin-right: 1rem;
+    font-size: 1.4rem;
+    background: rgba(#eee, 0.1);
+    border: #999 solid 1px;
+    box-shadow: 1px 1px 5px rgba(#000, 0.5);
+    border-radius: $commonBorderRadius;
+    font-weight: 600;
+    color: #eee;
+  }
+}  
+

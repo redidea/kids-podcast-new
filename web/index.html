@@ -1,0 +1,864 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+  <title>聽說有故事 Podcast | 台灣優質原創兒童故事節目 - 叮噹媽咪與小紅</title>
+  <meta name="description"
+    content="聽說有故事是由叮噹媽咪與小紅共同製作，提供適合 6-12 歲小學生的原創兒童故事、廣播劇。連續四年獲頒媒體觀察基金會「兒少優質節目」，獲選獲得年度最佳大眾票選獎、入選年度最佳聲音節目獎" />
+
+  <link rel="stylesheet" href="assets/plugins/aos/aos.css">
+  <link rel="stylesheet" href="assets/plugins/slick/slick.css">
+  <link rel="stylesheet" href="assets/plugins/slick/slick-theme.css">
+
+  <link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.6.0/slick.min.css'>
+
+  <link rel="stylesheet" href="css/style.css" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600;700;900&display=swap"
+    rel="stylesheet" />
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "PodcastSeries",
+      "name": "聽說有故事 Podcast",
+      "url": "https://你的真實官網網址.com",
+      "sameAs": [
+        "https://www.facebook.com/叮噹媽咪的故事花園",
+        "https://open.firstory.me/user/ckk0vr9q87d8r08151lq0w540"
+      ],
+      "description": "累積收聽破 1,500 萬次，專為 6-12 歲小學生打造的原創兒童廣播劇。內容涵蓋東方神話、校園生活與品格教育。",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "叮噹媽咪",
+          "jobTitle": "專業配音員",
+          "description": "擅長聲音演繹多重角色，專注於兒童有聲內容製作。"
+        },
+        {
+          "@type": "Person",
+          "name": "劉俊宏 (劉小紅)",
+          "jobTitle": "兒童文學作家 / 網頁工程師",
+          "sameAs": "https://你的個人或著作連結"
+        }
+      ],
+      "audience": {
+        "@type": "ParentAudience",
+        "suggestedAge": {
+          "@type": "QuantitativeValue",
+          "minValue": 6,
+          "maxValue": 12
+        }
+      },
+      "award": ["台灣優質兒童節目獎 (2022-2025)", "新空中文學獎 (佳作)"]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "適合小學生聽的 Podcast 推薦有哪些？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "《聽說有故事》是專為小學低、中、高年級設計的廣播劇 Podcast，內容包含成語運用、歷史典故（如西遊記、哪吒）與校園品格教育，連續四年獲得媒體觀察基金會推薦。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "聽故事可以學到什麼？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "透過《聽說有故事》的劇情編排，孩子能在潛移默化中學習成語、增加詞彙量，並透過角色互動培養同理心與解決問題的能力。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+  <style>
+    /* 為了播放器新增的一點樣式修正 */
+    .home-hero__player-container {
+      margin-top: 2rem;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      /* 讓播放器置中 */
+    }
+
+    /* 手機版調整 */
+    @media only screen and (max-width: 600px) {
+      .home-hero__player-container iframe {
+        height: 450px;
+        /* 手機上保持足夠高度 */
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="header">
+    <div class="header__content">
+      <div class="header__logo-container">
+        <div class="header__logo-img-cont">
+          <img src="./assets/png/logo.png" alt="聽說有故事 Logo" class="header__logo-img" />
+        </div>
+      </div>
+      <div class="header__main">
+        <ul class="header__links">
+          <li class="header__link-wrapper">
+            <a href="#hero" class="header__link"> 首頁 </a>
+          </li>
+          <li class="header__link-wrapper">
+            <a href="#programmeplayer" class="header__link">立即收聽 </a>
+          </li>
+          <li class="header__link-wrapper">
+            <a href="#about" class="header__link">關於我們 </a>
+          </li>
+          <li class="header__link-wrapper">
+            <a href="#playlists" class="header__link">精選故事</a>
+          </li>
+          <li class="header__link-wrapper">
+            <a href="#books" class="header__link">實體書</a>
+          </li>
+          <li class="header__link-wrapper">
+            <a href="#faq" class="header__link">常見問題</a>
+          </li>
+        </ul>
+        <div class="header__main-ham-menu-cont">
+          <img src="./assets/svg/ham-menu.svg" alt="hamburger menu" class="header__main-ham-menu" />
+          <img src="./assets/svg/ham-menu-close.svg" alt="hamburger menu close"
+            class="header__main-ham-menu-close d-none" />
+        </div>
+      </div>
+    </div>
+    <div class="header__sm-menu">
+      <div class="header__sm-menu-content">
+        <ul class="header__sm-menu-links">
+          <li class="header__sm-menu-link">
+            <a href="#hero"> 首頁 </a>
+          </li>
+          <li class="header__sm-menu-link">
+            <a href="#programmeplayer"> 立即收聽 </a>
+          </li>
+          <li class="header__sm-menu-link">
+            <a href="#about"> 關於我們 </a>
+          </li>
+          <li class="header__sm-menu-link">
+            <a href="#playlists"> 精選故事 </a>
+          </li>
+          <li class="header__sm-menu-link">
+            <a href="#books"> 實體書 </a>
+          </li>
+          <li class="header__sm-menu-link">
+            <a href="#contact"> 聯絡我們 </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <section id="hero" class="home-hero">
+    <div class="home-hero__content">
+      <div class="home-hero-img" data-aos="fade-up"><img src="assets/png/home-hero-img.png" alt=""
+          class="img-fluid-center"></div>
+      <h1 class="heading-primary">聽說有故事</h1>
+      <div class="home-hero__info">
+        <p class="text-primary">
+          親子故事 Podcast，專注於啟發孩子閱讀與想像力，擁有超過千萬收聽數，穩居兒童與家庭排行榜。
+          每週五更新節目
+        </p>
+        <br>
+        <h2 class="heading-sub">
+          選擇收聽頻道
+        </h2>
+        <div class="home-hero__btn">
+          <a href="#" target="_blank"><img src="assets/png/apple-podcasts-icon.png" alt="聽說有故事 Apple Podcast"
+              class="img-fluid-center"></a>
+          <a href="#" target="_blank"><img src="assets/png/spotify-icon.png" alt="聽說有故事 spotify Podcast"
+              class="img-fluid-center"></a>
+          <a href="#" target="_blank"><img src="assets/png/kkbox-icon.png" alt="聽說有故事 kkbox Podcast"
+              class="img-fluid-center"></a>
+          <a href="#" target="_blank"><img src="assets/png/yt-icon.png" alt="聽說有故事 youtube"
+              class="img-fluid-center"></a>
+        </div>
+
+      </div>
+
+      <!-- 
+      <div class="home-hero__cta" style="margin-top: 2rem;">
+        <a href="#playlists" class="btn btn--bg">探索更多故事系列</a>
+      </div> -->
+    </div>
+
+    <div class="home-hero__socials">
+      <div class="home-hero__social">
+        <a href="#" class="home-hero__social-icon-link" title="Facebook">
+          <img src="./assets/png/facebook-ico.png" alt="FB" class="home-hero__social-icon" />
+        </a>
+      </div>
+      <div class="home-hero__social">
+        <a href="#" class="home-hero__social-icon-link" title="IG">
+          <img src="./assets/png/ig-ico.png" alt="IG" class="home-hero__social-icon" />
+        </a>
+      </div>
+    </div>
+    <div class="home-hero__mouse-scroll-cont">
+      <div class="mouse"></div>
+    </div>
+  </section>
+
+  <section id="programmeplayer" class="programmeplayer sec-pad">
+    <div class="main-container">
+      <h2 class="heading heading-sec heading-sec__mb-med">
+        <span class="heading-sec__main">立即收聽</span>
+        <span class="heading-sec__sub">
+          快來聽聽看，最新的節目唷!
+        </span>
+      </h2>
+      <div class="text-center">
+        <iframe height="450" width="100%" title="Media player"
+          src="https://embed.podcasts.apple.com/us/podcast/%E8%81%BD%E8%AA%AA%E6%9C%89%E6%95%85%E4%BA%8B/id1568968814?itscg=30200&amp;itsct=podcast_box_player&amp;ls=1&amp;mttnsubad=1568968814&amp;theme=auto"
+          id="embedPlayer"
+          sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-top-navigation-by-user-activation"
+          allow="autoplay *; encrypted-media *; clipboard-write"
+          style="border: 0px; border-radius: 12px; width: 100%; height: 450px; max-width: 660px;">
+        </iframe>
+      </div>
+
+    </div>
+
+  </section>
+
+  <section id="playlists" class="projects sec-pad">
+    <div class="main-container1">
+      <h2 class="heading heading-sec heading-sec__mb-bg">
+        <span class="heading-sec__main heading-sec__main--lt">精選原創故事</span>
+        <span class="heading-sec__sub heading-sec__sub--lt">
+          節目最受歡迎排行榜，各種不同主題故事，讓孩子專注聆聽的好故事
+        </span>
+      </h2>
+
+      <div class="projects__content">
+        <div class="projects-list projects-list-1">
+
+          <div class="projects__row">
+            <div class="projects__row-img-cont">
+              <img src="./assets/jpeg/school-cover.jpg" alt="我的忍者同學" class="projects__row-img" loading="lazy" />
+            </div>
+            <div class="projects__row-content">
+              <h3 class="projects__row-content-title">我的忍者同學</h3>
+              <p class="projects__row-content-desc">
+                剛升國中的小艾是個存在感極低的「邊緣人」，卻意外被性格高調、自稱是「忍者」的怪咖轉學生阿壹纏上！阿壹為了修煉成「普通人」，竟強行入住小艾家？當內向社恐遇上爆笑忍術，一段荒謬又溫馨的校園冒險就此展開，小艾能打破隱形魔咒，順利交到朋友嗎？
+              </p>
+              <div class="skills-list">
+                <div class="skills-list__skill">校園喜劇</div>
+                <div class="skills-list__skill">忍者</div>
+                <div class="skills-list__skill">友情</div>
+                <div class="skills-list__skill">各科知識</div>
+              </div>
+              <a href="#" class="btn btn--med btn--theme-w dynamicBgClr" target="_blank">收聽故事</a>
+            </div>
+          </div>
+
+          <div class="projects__row">
+            <div class="projects__row-img-cont">
+              <img src="./assets/jpeg/Super_Power_Detective_Agency-cover.jpg" alt="超能偵探社" class="projects__row-img"
+                loading="lazy" />
+            </div>
+            <div class="projects__row-content">
+              <h3 class="projects__row-content-title">超能偵探社</h3>
+              <p class="projects__row-content-desc">
+                17歲的高中生亨利，表面是天才偵探，其實擁有「握手就能讀取記憶」的作弊超能力！因誤會揹上巨債的熱血女警蘇菲，被迫成為他的辦案搭檔。當「直覺系」神童遇上「邏輯派」女警，從富豪竊案到議員之子失蹤，這對歡喜冤家如何在爆笑互動中，聯手破解懸案真相？
+              </p>
+              <div class="skills-list">
+                <div class="skills-list__skill">偵探辦案</div>
+                <div class="skills-list__skill">怪盜對決</div>
+                <div class="skills-list__skill">邏輯推理</div>
+                <div class="skills-list__skill">辦理案件</div>
+
+              </div>
+
+              <a href="#" class="btn btn--med btn--theme-w dynamicBgClr" target="_blank">收聽故事</a>
+
+            </div>
+          </div>
+
+          <div class="projects__row">
+            <div class="projects__row-img-cont">
+              <img src="./assets/jpeg/Grandpas_Yokai_Friends-cover.png" alt="阿公的妖怪朋友" class="projects__row-img"
+                loading="lazy" />
+            </div>
+            <div class="projects__row-content">
+              <h3 class="projects__row-content-title">阿公的妖怪朋友</h3>
+              <p class="projects__row-content-desc">
+                剛回鄉的資優生志雄，意外穿越到神秘的「妖怪世界」！為了回家，他與阿溪、火麞及貓爺結盟，挑戰收服上古「煞神」。當理性資優生撞上失控的妖怪大亂鬥，這場熱血又爆笑的台灣奇幻冒險即將展開！
+              </p>
+              <div class="skills-list">
+                <div class="skills-list__skill">奇幻冒險</div>
+                <div class="skills-list__skill">台灣妖怪</div>
+                <div class="skills-list__skill">60年代</div>
+                <div class="skills-list__skill">斬妖除魔</div>
+
+              </div>
+
+              <a href="#" class="btn btn--med btn--theme-w dynamicBgClr" target="_blank">收聽故事</a>
+
+            </div>
+          </div>
+
+          <div class="projects__row">
+            <div class="projects__row-img-cont">
+              <img src="./assets/jpeg/Pirate_Girl_YiLin_Adventure-cover.png" alt="海盜女孩101" class="projects__row-img"
+                loading="lazy" />
+            </div>
+            <div class="projects__row-content">
+              <h3 class="projects__row-content-title">海盜女孩101</h3>
+              <p class="projects__row-content-desc">
+                10歲的伊琳夢想成為超越爸爸的「黃金級海盜船長」，但爸爸卻只給她一把神秘鑰匙和一張看不懂的藏寶圖作為生日禮物？為了證明實力並爭取登船資格，伊琳與好友羅伊組成「尋寶小隊」，在古嚕嚕小鎮展開冒險！他們能否解開謎題找到寶藏，踏上偉大的航道呢？
+              </p>
+              <div class="skills-list">
+                <div class="skills-list__skill">海盜冒險</div>
+                <div class="skills-list__skill">尋寶解謎</div>
+                <div class="skills-list__skill">海怪</div>
+                <div class="skills-list__skill">親情友情</div>
+              </div> <a href="#" class="btn btn--med btn--theme-w dynamicBgClr" target="_blank">收聽故事</a>
+            </div>
+          </div>
+
+          <div class="projects__row">
+            <div class="projects__row-img-cont">
+              <img src="./assets/jpeg/Robot_Nanny_Robo_27-cover.jpg" alt="森林保母-睿伯27" class="projects__row-img"
+                loading="lazy" />
+            </div>
+            <div class="projects__row-content">
+              <h3 class="projects__row-content-title">森林保母-睿伯27</h3>
+              <p class="projects__row-content-desc">
+                保母機器人睿伯27在無人的「福爾摩沙森林保護區」甦醒。失去記憶的他，遇見孤單小獼猴與傲嬌雲豹，竟發揮本能組建了「跨物種家庭」！他不僅蓋起溫暖的家，更成為能翻譯萬物語言的「森林溝通者」。當高科技遇上大自然，一段溫馨療癒的森林冒險就此展開，睿伯將如何找到新的生存意義？
+              </p>
+              <div class="skills-list">
+                <div class="skills-list__skill">機器人</div>
+                <div class="skills-list__skill">環境永續</div>
+                <div class="skills-list__skill">台灣原生動物</div>
+                <div class="skills-list__skill">溫馨療癒</div>
+
+              </div>
+
+              <a href="#" class="btn btn--med btn--theme-w dynamicBgClr" target="_blank">收聽故事</a>
+
+            </div>
+          </div>
+
+          <div class="projects__row">
+            <div class="projects__row-img-cont">
+              <img src="./assets/jpeg/me1-cover.png" alt="我的師父叫梅林" class="projects__row-img" loading="lazy" />
+            </div>
+            <div class="projects__row-content">
+              <h3 class="projects__row-content-title">我的師父叫梅林</h3>
+              <p class="projects__row-content-desc">
+                討厭大法師梅林的少年波特，卻意外被選為接班人！原以為能學會帥氣魔法，卻整天被魔法拖把監視、被迫做苦工？擁有「與動物對話」天賦的他，在巨龍跩根的陪伴下，不僅要面對調皮的魔法生物，還得解開父親犧牲的真相。這段充滿驚奇的師徒修煉，究竟會發生什麼爆笑趣事？
+              </p>
+              <div class="skills-list">
+                <div class="skills-list__skill">奇幻</div>
+                <div class="skills-list__skill">魔法世界</div>
+                <div class="skills-list__skill">跩根巨龍</div>
+                <div class="skills-list__skill">冒險旅程</div>
+
+              </div>
+
+              <a href="#" class="btn btn--med btn--theme-w dynamicBgClr" target="_blank">收聽故事</a>
+
+            </div>
+          </div>
+
+
+          <div class="projects__row">
+            <div class="projects__row-img-cont">
+              <img src="./assets/jpeg/nezha-cover.jpg" alt="哪吒故事封面" class="projects__row-img" loading="lazy" />
+            </div>
+            <div class="projects__row-content">
+              <h3 class="projects__row-content-title">我的弟弟叫哪吒</h3>
+              <p class="projects__row-content-desc">
+                剛放暑假的木柵，誤打誤撞穿越到古代，搖身一變成為傳說中的「木吒」！不僅拜太乙真人為師，還多了個闖禍精弟弟「哪吒」。為了醫治母親，這對半路兄弟檔展開爆笑又熱血的修煉與冒險，他們能順利完成任務回家嗎？
+              </p>
+              <div class="skills-list">
+                <div class="skills-list__skill">穿越冒險</div>
+                <div class="skills-list__skill">神話故事</div>
+                <div class="skills-list__skill">有笑有淚</div>
+                <div class="skills-list__skill">成長勇氣</div>
+
+              </div>
+
+              <a href="#" class="btn btn--med btn--theme-w dynamicBgClr" target="_blank">收聽故事</a>
+
+            </div>
+          </div>
+
+          <div class="projects__row">
+            <div class="projects__row-img-cont">
+              <img src="./assets/jpeg/nezha2-cover.png" alt="十二靈獸封面" class="projects__row-img" loading="lazy" />
+            </div>
+            <div class="projects__row-content">
+              <h3 class="projects__row-content-title">我的弟弟叫哪吒2：十二靈獸</h3>
+              <p class="projects__row-content-desc">
+                木柵的平靜暑假，被穿越而來的「哪吒」打破！原來天界靈獸宮遭毀，十二靈獸散落人間引發混亂。木柵與附身在弟弟身上的哪吒組成搭檔，在台北展開收服任務！從象山大戰豬妖到西門町對決哮天犬，連孫悟空都現身助陣。這場跨越三千年的兄弟羈絆，能否順利化解危機？
+              </p>
+              <div class="skills-list">
+                <div class="skills-list__skill">現代冒險</div>                
+                <div class="skills-list__skill">兄弟情深</div>
+                <div class="skills-list__skill">收服靈獸</div>
+                <div class="skills-list__skill">歡笑有淚</div>
+              </div> <a href="#" class="btn btn--med btn--theme-w dynamicBgClr" target="_blank">收聽故事</a>
+            </div>
+          </div>
+
+          <div class="projects__row">
+            <div class="projects__row-img-cont">
+              <img src="./assets/jpeg/nezha3-cover.jpg" alt="仙人指路封面" class="projects__row-img" loading="lazy" />
+            </div>
+            <div class="projects__row-content">
+              <h3 class="projects__row-content-title">我的弟弟叫哪吒3：仙人指路</h3>
+              <p class="projects__row-content-desc">
+                賣稻餅少年木榆救了失憶男童哪吒，兩人結拜兄弟。為躲避惡霸與尋求力量，他們前往雲斗山拜師修仙。途中偶遇楊戩，最終見到性格古怪的左道與右道仙人，展開充滿未知的修煉之旅，哪吒的身世之謎也將逐漸揭曉。
+              </p>
+              <div class="skills-list">
+                <div class="skills-list__skill">仙俠冒險</div>
+                <div class="skills-list__skill">兄弟情深</div>                
+                <div class="skills-list__skill">封神演義</div>
+                <div class="skills-list__skill">歡笑有淚</div>
+
+              </div>
+
+              <a href="#" class="btn btn--med btn--theme-w dynamicBgClr" target="_blank">收聽故事</a>
+
+            </div>
+          </div>
+
+        </div>
+
+
+
+        <h2 class="heading heading-sec heading-sec__mb-bg">
+        <span class="heading-sec__main heading-sec__main--lt">精選書集系列</span>
+        <span class="heading-sec__sub heading-sec__sub--lt">
+          取得出版社授權，說好書推薦給孩子，增加孩子閱讀興趣
+        </span>
+      </h2>
+
+
+        <div class="projects-list projects-list-2">
+
+          <div class="projects__row">
+            <div class="projects__row-img-cont">
+              <img src="./assets/jpeg/rd1-cover.jpg" alt="馴神獸的女孩" class="projects__row-img" loading="lazy" />
+            </div>
+            <div class="projects__row-content">
+              <h3 class="projects__row-content-title">馴神獸的女孩</h3>
+              <p class="projects__row-content-desc">
+                <strong>出版社：</strong>晴好出版社
+              </p>
+              <a href="#" class="btn btn--med btn--theme-w dynamicBgClr" target="_blank">收聽此系列</a>
+            </div>
+          </div>
+
+          <div class="projects__row">
+            <div class="projects__row-img-cont">
+              <img src="./assets/jpeg/rd2-cover.png" alt="時間怪客" class="projects__row-img" loading="lazy" />
+            </div>
+            <div class="projects__row-content">
+              <h3 class="projects__row-content-title">時間怪客</h3>
+              <p class="projects__row-content-desc">
+                <strong>出版社：</strong>小兵出版社
+              </p>
+              <a href="#" class="btn btn--med btn--theme-w dynamicBgClr" target="_blank">收聽此系列</a>
+            </div>
+          </div>
+
+          <div class="projects__row">
+            <div class="projects__row-img-cont">
+              <img src="./assets/jpeg/rd3-cover.jpg" alt="鬧鬼圖書館" class="projects__row-img" loading="lazy" />
+            </div>
+            <div class="projects__row-content">
+              <h3 class="projects__row-content-title">鬧鬼圖書館</h3>
+              <p class="projects__row-content-desc">
+                <strong>出版社：</strong>晨星出版社
+              </p>
+              <a href="#" class="btn btn--med btn--theme-w dynamicBgClr" target="_blank">收聽此系列</a>
+            </div>
+          </div>
+
+           <div class="projects__row">
+            <div class="projects__row-img-cont">
+              <img src="./assets/jpeg/rd5-cover.jpg" alt="萬事保研究所" class="projects__row-img" loading="lazy" />
+            </div>
+            <div class="projects__row-content">
+              <h3 class="projects__row-content-title">萬事保研究所</h3>
+              <p class="projects__row-content-desc">
+                <strong>出版社：</strong>富邦產險出版
+              </p>
+              <a href="#" class="btn btn--med btn--theme-w dynamicBgClr" target="_blank">收聽此系列</a>
+            </div>
+          </div>
+
+          <div class="projects__row">
+            <div class="projects__row-img-cont">
+              <img src="./assets/jpeg/rd4-cover.jpg" alt="爺爺的鏡子" class="projects__row-img" loading="lazy" />
+            </div>
+            <div class="projects__row-content">
+              <h3 class="projects__row-content-title">爺爺的鏡子</h3>
+              <p class="projects__row-content-desc">
+                <strong>出版社：</strong>小漫遊文化出版社
+              </p>
+              <a href="#" class="btn btn--med btn--theme-w dynamicBgClr" target="_blank">收聽此系列</a>
+            </div>
+          </div>
+
+         
+          <div class="projects__row">
+            <div class="projects__row-img-cont">
+              <img src="./assets/jpeg/rd6-cover.jpg" alt="穿著熊熊裝的噴火恐龍" class="projects__row-img" loading="lazy" />
+            </div>
+            <div class="projects__row-content">
+              <h3 class="projects__row-content-title">穿著熊熊裝的噴火恐龍</h3>
+              <p class="projects__row-content-desc">
+                <strong>出版社：</strong>小五南出版社
+              </p>
+              <a href="#" class="btn btn--med btn--theme-w dynamicBgClr" target="_blank">收聽此系列</a>
+            </div>
+          </div>
+         
+
+
+        </div>
+
+
+      </div>
+    </div>
+  </section>
+  <section id="about" class="about sec-pad">
+    <div class="main-container">
+      <h2 class="heading heading-sec heading-sec__mb-med">
+        <span class="heading-sec__main">關於 聽說有故事</span>
+        <span class="heading-sec__sub">
+          用聲音陪伴孩子長大的故事花園
+        </span>
+      </h2>
+      <div class="about__content">
+        <div class="about__people">
+          <img src="assets/png/about-img.png" alt="" class="img-fluid-center">
+        </div>
+        <div class="about__content-main">
+          <h3 class="about__content-title">主持人&編劇</h3>
+          <div class="about__content-details">
+            <h1>叮噹媽咪 & 小紅</h1>
+            <p class="about__content-details-para">
+              節目由「叮噹媽咪」與「小紅」夫妻檔聯手製作。<br>
+              叮噹媽咪擁有多變又溫暖的聲音，與榮獲新航文學獎的小紅作家聯手，製作出許多精彩原創故事。<br>
+              帶領寶貝們放下手機用耳朵聆聽，一同遨遊想像世界培養自信與解決問題的能力，陪伴無數家庭溫暖成長。<br><br>
+              <b>適合5-12歲孩子的收聽，不僅是最棒的睡前故事，更是開車救星、育兒好幫手!</b>
+
+            </p>
+
+
+          </div>
+
+        </div>
+        <div class="about__content-skills">
+          <h3 class="about__content-title">節目獲獎</h3>
+          <div class="skills">
+            <div class="skills__skill">★台灣兒少優質節目推薦獎 (2025-2022)</div>
+            <div class="skills__skill">★獲得第四屆新航兒童文學獎</div>
+            <div class="skills__skill">★獲選2025年度最佳大眾票選獎</div>
+            <div class="skills__skill">★入選2025年度最佳聲音節目獎</div>
+            <div class="skills__skill">★博客來年度暢銷橋梁書</div>
+            <div class="skills__skill">★KKBOX百大風雲榜</div>
+            <div class="skills__skill">★超過1500萬+ 收聽次數</div>
+            <div class="skills__skill">★APPLE Podcast百大排行</div>
+          </div>
+        </div>
+        <div class="about__content-skills">
+          <h3 class="about__content-title">經歷項目</h3>
+          <div class="skills">
+            
+            <div class="skills__skill">★中小學生讀物選介 書展故事活動</div>
+            <div class="skills__skill">★桃園兒童藝術節 故事活動</div>
+            <div class="skills__skill">★Kido 親子時堂 書展故事活動</div>
+            <div class="skills__skill">★目目《尋常之外》特展 故事活動</div>
+            <div class="skills__skill">★kokozi 親子故事活動</div>
+            <div class="skills__skill">★企業兒童Podcast營</div>
+            <div class="skills__skill">★叮噹媽咪超過千場故事派對</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="books" class="about sec-pad">
+  <div class="main-container">
+    <h2 class="heading heading-sec heading-sec__mb-med">
+      <span class="heading-sec__main">實體書出版</span>
+      <span class="heading-sec__sub">
+        從耳朵聽到眼睛看，實體童書培養閱讀能力
+      </span>
+    </h2>
+
+    <div class="about__content books-grid">
+      
+      <div class="about__content-main book-card">
+        <div class="about__content-img">
+          <img src="assets/jpeg/book1.png" alt="我的弟弟哪吒封面" class="rwd-img-center">
+        </div>
+        <h3 class="about__content-title">《我的弟弟哪吒1：三千年之約》</h3>
+        <p class="about__content-details-para">
+          聽過 Podcast 還不過癮嗎？實體書收錄了廣播劇中沒有的隱藏細節與精美插畫。
+        </p>
+        <ul>
+          <li>作者：劉小紅、叮噹媽咪</li>
+          <li>出版日期：2025年7月</li>
+          <li>集數：第一集</li>
+        </ul>
+        <a href="#" class="btn btn--med btn--theme dynamicBgClr">前往博客來購買</a>
+      </div>
+
+      <div class="about__content-main book-card">
+        <div class="about__content-img">
+           <img src="assets/jpeg/book2.png" alt="我的弟弟哪吒封面" class="rwd-img-center">
+        </div>
+        <h3 class="about__content-title">《我的弟弟哪吒2：十二靈獸(上)》</h3>
+        <p class="about__content-details-para">
+          預計2026年4月，與大家見面!
+        </p>
+        <ul>
+          <li>作者：劉小紅、叮噹媽咪</li>
+          <li>預計出版：</li>
+          <li>集數：第二集</li>
+        </ul>
+        <a class="btn btn--med btn--theme-none dynamicBgClr">即將上市</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <section id="faq" class="sec-pad">
+  <div class="main-container">
+    <h2 class="heading heading-sec heading-sec__mb-med">
+      <span class="heading-sec__main">常見問題 (FAQ)</span>
+    </h2>
+    <div class="faq-container">
+      
+      <div class="faq-item">
+        <button class="faq-question">
+          <h3>Q：請問《聽說有故事》適合幾歲的小朋友聽？</h3>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>
+            A：我們的故事主要針對 6-12 歲 (國小階段) 的孩子設計，內容包含成語運用與較複雜的劇情邏輯，但 3-5 歲幼兒在父母陪同下也非常適合收聽。
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          <h3>Q：哪裡可以收聽完整的節目？</h3>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>
+            A：您可以透過 Apple Podcast, Spotify, KKBOX 等各大平台免費收聽。
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          <h3>Q：請問有提供故事的逐字稿或劇本嗎？</h3>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>
+            A：部分故事已改編成實體書《我的弟弟叫哪吒》，我們也在官網提供精選集數的教育重點整理。
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <section id="contact" class="contact sec-pad dynamicBg">
+    <div class="main-container">
+      <h2 class="heading heading-sec heading-sec__mb-med">
+        <span class="heading-sec__main heading-sec__main--lt">聯絡我們</span>
+        <span class="heading-sec__sub heading-sec__sub--lt">
+          任何合作需求、廣告置入或聽眾問題，歡迎與我們聯繫
+        </span>
+      </h2>
+      <div class="contact__form-container">
+        <form action="https://formspree.io/f/xzdvnnlg" method="POST" class="contact__form">
+
+          <div class="contact__form-field">
+            <label class="contact__form-label" for="name">姓名</label>
+            <input required placeholder="您的姓名" type="text" class="contact__form-input" name="name" id="name" />
+          </div>
+
+          <div class="contact__form-field">
+            <label class="contact__form-label" for="email">Email</label>
+            <input required placeholder="您的 Email" type="email" class="contact__form-input" name="email" id="email" />
+          </div>
+
+          <div class="contact__form-field">
+            <label class="contact__form-label" for="message">訊息內容</label>
+            <textarea required cols="30" rows="10" class="contact__form-input" placeholder="請輸入您的訊息..." name="message"
+              id="message"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn--theme contact__btn">
+            送出訊息
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="main-footer">
+    <div class="main-container">
+      <div class="main-footer__upper">
+        <div class="main-footer__row main-footer__row-1">
+          <h2 class="heading heading-sm main-footer__heading-sm">
+            <span>社群</span>
+          </h2>
+          <div class="main-footer__social-cont">
+            <a target="_blank" rel="noreferrer" href="#">
+              <img class="main-footer__icon" src="./assets/png/facebook-ico.png" alt="FB" />
+            </a>
+            <a target="_blank" rel="noreferrer" href="#">
+              <img class="main-footer__icon" src="./assets/png/ig-ico.png" alt="IG" />
+            </a>
+            <a target="_blank" rel="noreferrer" href="#">
+              <img class="main-footer__icon" src="./assets/png/yt-ico.png" alt="YT" />
+            </a>
+          </div>
+        </div>
+        <div class="main-footer__row main-footer__row-2">
+          <h4 class="heading heading-sm text-lt">聽說有故事</h4>
+          <p class="main-footer__short-desc">
+            兒童故事最佳選擇。
+          </p>
+        </div>
+      </div>
+
+      <div class="main-footer__lower">
+        &copy; Copyright © 2025 聽說有故事  Podcast      <br>
+        未經授權，禁止轉載
+      </div>
+    </div>
+  </footer>
+
+
+  <div id="success-modal" class="modal-overlay">
+    <div class="modal-content">
+      <div class="modal-icon">🎉</div>
+      <h3 class="modal-title">發送成功！</h3>
+      <p class="modal-desc">感謝您的訊息，我們已收到並會盡快回覆您。</p>
+      <button id="close-modal-btn" class="btn btn--theme">好的，我知道了</button>
+    </div>
+  </div>
+
+  <script src="assets/js/jquery-2.2.0.min.js" type="text/javascript"></script>
+  <script src='https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.6.0/slick.min.js'></script>
+  <!-- Aos -->
+  <script src="assets/plugins/aos/aos.js"></script>
+
+
+  <script src="./index.js"></script>
+</body>
+
+
+<script type="text/javascript">
+  AOS.init({
+    duration: 800,
+    easing: "ease-out-sine",
+    once: false,
+    mirror: false,
+    anchorPlacement: "center-center",
+  });
+  $('.projects-list-1').slick({
+    centerMode: true,
+    centerPadding: '60px',
+    slidesToShow: 4,
+    responsive: [
+      {
+        breakpoint: 768,
+        settings: {
+          arrows: false,
+          centerMode: true,
+          centerPadding: '40px',
+          slidesToShow: 3
+        }
+      },
+      {
+        breakpoint: 480,
+        settings: {
+          arrows: false,
+          centerMode: true,
+          centerPadding: '40px',
+          slidesToShow: 1
+        }
+      }
+    ]
+  });
+  $('.projects-list-2').slick({
+    centerMode: true,
+    centerPadding: '60px',
+    slidesToShow: 4,
+    responsive: [
+      {
+        breakpoint: 768,
+        settings: {
+          arrows: false,
+          centerMode: true,
+          centerPadding: '40px',
+          slidesToShow: 3
+        }
+      },
+      {
+        breakpoint: 480,
+        settings: {
+          arrows: false,
+          centerMode: true,
+          centerPadding: '40px',
+          slidesToShow: 1
+        }
+      }
+    ]
+  });
+
+
+
+
+
+  function isIE() {
+    if (!!window.ActiveXObject || "ActiveXObject" in window)
+      return true; else return false;
+  }
+  $(function () {
+    if (isIE() == true) {
+      alert("本頁面不支援Internet Explorer瀏覽器。 請您改用Google Chrome、 Edge、 Safari、 Firefox等瀏覽器， 以獲得最佳瀏覽體驗。");
+    } else {
+
+    }
+  });
+</script>
+
+</html>
